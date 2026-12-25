@@ -35,12 +35,14 @@ These parts are required regardless of which mmWave sensor you choose to use.
 This PCB supports two different mmWave radar modules, but only one can be connected at a time.
 
 #### Option A: LD2450 
+Description: This MMWave sensor is a generally good pick. It has a range of about 6m horozontal, has 2D zone positoining, a wide (at least 120 Degrees) FOV, and is a good sensitivity. It costs around $4.30 USD per 1 if you buy a 2 pack. Choose this if you would prefer 2D zone positioning and don't need longer ranges or very high sensitivity.
 | Part Name | Qty | Notes | Sourcing Options |
 | :--- | :---: | :--- | :--- |
 | **LD2450 mmWave Board** | 1 | Target tracking mmWave sensor. Buying a 2-pack is cheapest, even cheaper than a 5-pack somehow. | [AliExpress](https://s.click.aliexpress.com/e/_c3RyXVX3) |
 | **Dual Row 4-pin Header (2mm)** | 1 | Connects the LD2450 module to the custom PCB. **Note: This is 2mm pitch! Not the typical 2.54mm pitch - this is dictated by the connector the LD2450 uses** | [Mouser](https://mou.sr/3VlU9um) |
 
 #### Option B: DFRobot SEN0609
+Description: This MMWave sensor is a more specialised pick, with a more focoused beam with a range up to 25m, sacrificing the 2D zone support and the FOV becomes much smaller than the LD2450. Choose this when you need higher sensitivity or longer range and less so 2D zone positioning. It costs significantly more per board, at around $13.90 USD per 1. 
 | Part Name | Qty | Notes | Sourcing Options |
 | :--- | :---: | :--- | :--- |
 | **DFRobot mmWave Board** | 1 | DFRobot human presence sensor. | [Mouser](https://mou.sr/3TrZVKl) |
